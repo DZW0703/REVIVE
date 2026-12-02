@@ -32,7 +32,7 @@ Experiments on OVO-Bench and StreamingBench examine how revisable memory handles
 
 ~~~bibtex
 @inproceedings{wang2027revive,
-  title     = {REVIVE: REVisable Inference-time Visual Event Memory for Streaming Video Understanding},
+  title     = {{REVIVE: REVisable Inference-time Visual Event Memory for Streaming Video Understanding}},
   author    = {Wang, Dezhen and Wang, Yu},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
