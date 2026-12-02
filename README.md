@@ -6,9 +6,11 @@
 
 ### Accepted to AAAI 2027 · Main Technical Track
 
-**Dezhen Wang · Yu Wang**
+**Dezhen Wang · Yu Wang<sup>*</sup>**
 
 School of Computer Science and Technology, Tongji University
+
+<sup>*</sup> Corresponding author.
 
 **All code will be available soon. 😊**
 
