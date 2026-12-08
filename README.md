@@ -1,6 +1,6 @@
 <div align="center">
 
-# REVIVE: REVisable Inference-time Visual Event Memory for Streaming Video Understanding
+# :movie_camera: REVIVE: REVisable Inference-time Visual Event Memory for Streaming Video Understanding
 
 ### Accepted to AAAI 2027 · Main Technical Track
 
