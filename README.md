@@ -10,7 +10,7 @@
 
 School of Computer Science and Technology, Tongji University
 
-**Coming soon. 😊**
+**All code will be available soon. 😊**
 
 </div>
 
