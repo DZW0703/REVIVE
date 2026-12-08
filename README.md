@@ -10,7 +10,7 @@ School of Computer Science and Technology, Tongji University
 
 <sup>*</sup> Corresponding author.
 
-**All code will be available soon. 😊**
+All code will be available soon. 😊
 
 </div>
 
